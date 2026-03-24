@@ -1,2 +1,1 @@
-Welcome to the GODOT_APP wiki!
-This is a test wiki page.
+Добро пожаловать в Wiki кейса 24. Сориентируйтесь в интересующую страницу через список страниц справа.
